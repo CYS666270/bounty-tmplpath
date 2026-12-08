@@ -1,0 +1,5 @@
+name: Hide templates from listings
+module: src/tmplpath/loaders.py
+base: 79258b8
+steps:
+  - run: python check.py list-filters

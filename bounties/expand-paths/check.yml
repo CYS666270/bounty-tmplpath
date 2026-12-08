@@ -1,0 +1,5 @@
+name: Expand `~` and environment variables in search paths
+module: src/tmplpath/loaders.py
+base: 79258b8
+steps:
+  - run: python check.py expand-paths

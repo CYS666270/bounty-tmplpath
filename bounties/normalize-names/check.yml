@@ -1,0 +1,5 @@
+name: Normalize template names
+module: src/tmplpath/loaders.py
+base: 79258b8
+steps:
+  - run: python check.py normalize-names
